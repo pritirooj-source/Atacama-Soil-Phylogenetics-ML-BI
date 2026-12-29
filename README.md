@@ -32,7 +32,7 @@ In this project, I built a multi-method phylogenetic workflow combining **Maximu
 * Mapped the Bayesian Posterior Probabilities (`BI%`) onto the ML tree topology via `iqtree -sup` to combine both support metrics into a single tree.
 
 ### 5. Final Tree Visualization (`iTOL`)
-I rooted the merged tree at `OUTGROUP_Archaea` in **iTOL**, highlighted major bacterial clades using color ranges, and displayed branch support values (`≥70%`).
+I rooted the merged tree at `OUTGROUP_Archaea` in **iTOL** and overlaid multi-layer annotations, including a colorblind-safe **Okabe-Ito phylum strip**, **log10 relative abundance heatmaps** comparing `Baquedano` vs. `Yungay` transects, and branch support values (`≥70%`).
 
 ![Hybrid Phylogenetic Tree](images/02_hybrid_phylogenetic_tree.jpg)
 
