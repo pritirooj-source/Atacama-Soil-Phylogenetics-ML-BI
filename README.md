@@ -32,7 +32,10 @@ In this project, I built a multi-method phylogenetic workflow combining **Maximu
 * Mapped the Bayesian Posterior Probabilities (`BI%`) onto the ML tree topology via `iqtree -sup` to combine both support metrics into a single tree.
 
 ### 5. Final Tree Visualization (`iTOL`)
-I rooted the merged tree at `OUTGROUP_Archaea` in **iTOL** and overlaid multi-layer annotations, including a colorblind-safe **Okabe-Ito phylum strip**, **log10 relative abundance heatmaps** comparing `Baquedano` vs. `Yungay` transects, and branch support values (`≥70%`).
+To make the final hybrid phylogeny publication-ready, I customized the tree in **iTOL** with the following settings:
+* **Rooting & Layout:** Rooted the tree at `OUTGROUP_Archaea` (`Re-root the tree here`) using a **Rectangular** layout, right-aligned leaf labels (`Arial, 20 px`), and `2 px` branch thickness.
+* **Branch Support Display:** Displayed hybrid support values (`SH-aLRT / aBayes / UFBoot2 / BI%`) at the midpoint of branches with a **`70–100%` threshold** (`18 px` font) to highlight well-supported nodes without visual clutter.
+* **Multi-Layer Annotations:** Overlaid a colorblind-safe **Okabe-Ito phylum color strip** (`itol_phylum_strip.txt`) alongside a **log10 relative abundance heatmap** (`itol_abundance_heatmap.txt`) comparing `Baquedano` vs. `Yungay` transects, and exported the figure at **300 DPI**.
 
 ![Hybrid Phylogenetic Tree](images/02_hybrid_phylogenetic_tree.jpg)
 
